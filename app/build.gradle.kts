@@ -17,8 +17,10 @@ android {
         applicationId = "dev.prxmi.notes"
         minSdk = 29
         targetSdk = 36
-        versionCode = 1
-        versionName = "1"
+        // CI sets BUILD_NUMBER to the workflow run number, so every release upgrades the last.
+        val build = System.getenv("BUILD_NUMBER")?.toIntOrNull() ?: 1
+        versionCode = build
+        versionName = "1.$build"
     }
     signingConfigs {
         if (releaseStoreFile != null) {
