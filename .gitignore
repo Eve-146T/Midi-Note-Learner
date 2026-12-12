@@ -1,0 +1,37 @@
+# Gradle / build
+.gradle/
+build/
+captures/
+.cxx/
+.externalNativeBuild/
+.kotlin/
+
+# Local config / secrets
+local.properties
+keystore.properties
+*.keystore
+*.jks
+
+# IDE / editor
+.idea/
+*.iml
+.vscode/
+*.swp
+.DS_Store
+
+# Artifacts
+*.apk
+*.aab
+
+# Agent / scratch
+.claude/
+.codex/
+.build-tmp/
+.local-tmp/
+
+# Personal notes and mockups stay local
+idea.md
+*.jpg
+*.jpeg
+*.png
+!app/src/**/*.png
